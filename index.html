@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Heartbyte 💗</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Screen 1 -->
+  <div class="card" id="screen1">
+    <h1>Hey Tharuni..!! ❤️</h1>
+    <button onclick="nextScreen()">Continue</button>
+  </div>
+
+  <!-- Screen 2 -->
+  <div class="card hidden" id="screen2">
+    <h2>Make sure that no one sees you 👀</h2>
+    <button onclick="nextScreen()">YES</button>
+  </div>
+
+  <!-- Screen 3 -->
+  <div class="card hidden" id="screen3">
+    <h2>Remember our first meet?? 🥹</h2>
+    <button onclick="nextScreen()">Hoooo Yeah... 😍</button>
+  </div>
+
+  <!-- Screen 4 -->
+  <div class="card hidden" id="screen4">
+    <img src="photo1.jpg" class="memory-img" />
+    <h3>Remember your first chai at Hyderabad Charminar?? ☕</h3>
+    <button onclick="nextScreen()">How can I forget that ❤️</button>
+  </div>
+
+  <!-- Screen 5 -->
+  <div class="card hidden" id="screen5">
+    <img src="photo2.jpg" class="memory-img" />
+    <h1 class="proposal">
+      Hey Miss.. <br>
+      <span>Tharuni Korapathi</span> 💗<br><br>
+      Will you be<br>
+      <span class="highlight">Mrs. Srikanth Talari?? 💍</span>
+    </h1>
+
+    <div class="buttons">
+      <button class="yes" onclick="yesClicked()">Yes ❤️</button>
+      <button class="no" onclick="noClicked()">No 🙈</button>
+    </div>
+  </div>
+
+  <!-- Screen 6 -->
+  <div class="card hidden" id="screen6">
+    <h1>💖💖💖</h1>
+    <p class="final-text">
+      Let’s live our lives happily forever…<br>
+      Always us ❤️
+    </p>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
